@@ -100,3 +100,48 @@ Prepare the other end of the cable using the same method as described in steps 4
 ![Open out the holes slightly](https://i.imgur.com/koEtMJ0.jpg)
 You may need to open out the holes slightly by inserting a knife tip or a small flat head screwdriver into the opening.
 
+# 16.
+
+![Wiggle the wires deep into the holes](https://i.imgur.com/NXgG85z.jpg)
+Wiggle the wires deep into the holes.
+
+# 17.
+
+![Tightly squeeze the solderless connector together](https://i.imgur.com/P0Jiha4.jpg)
+Tightly squeeze the solderless connector together.
+
+# 18.
+
+![Place the connector into the bottom side of the metal jacket](https://i.imgur.com/69jnxgA.jpg)
+Place the connector into the bottom side of the metal jacket.
+
+# 19.
+
+![Clip the top side of the metal jacket in place](https://i.imgur.com/SGwVZkD.jpg)
+Clip the top side of the metal jacket in place and fold the arms over.
+
+# 20.
+
+![Slide the heatshrink up to the metal jacket](https://i.imgur.com/yRgyK5E.jpg)
+Slide the heatshrink up to the metal jacket and shrink it with the heat gun.
+
+# 21.
+
+![Feed the 7mm dia heatshrink over the metal jacket](https://i.imgur.com/2ZaLJmD.jpg)
+Feed the 7mm dia heatshrink over the metal jacket.
+
+# 22.
+
+![Leave a few millimeters of overhang](https://i.imgur.com/KrlRxII.jpg)
+Leave a few millimeters of overhang so that when shrunk the end wraps around the front of the metal jacket.
+
+Assembly Complete!
+
+![Completed cable ends](https://i.imgur.com/60DISdD.jpg)
+You've now completed assembly of your solderless USB Micro cable.
+
+![Completed cable](https://i.imgur.com/CFBH5Am.jpg)
+
+
+
+
