@@ -58,3 +58,8 @@ Twist the shielding together and splay the wires. You will need to arrange the w
 
 ![Feed the metal USB-A jacket onto the cable](https://i.imgur.com/u41IjpL.jpg)
 Feed the metal USB-A jacket onto the cable.
+
+# 8.
+
+![Wiggle the wires into the solderless USB-A connector](https://i.imgur.com/VQP8hxo.jpg)
+Wiggle the wires into the solderless USB-A connector. Take note of the orientation of the connector.
