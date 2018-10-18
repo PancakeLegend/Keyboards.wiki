@@ -1,6 +1,6 @@
 ## Please read the entire guide before beginning assembly.
 
-![Completed cable](https://i.imgur.com/CFBH5Am.jpg)
+![Completed cable](https://i.imgur.com/kwcXyd3.jpg)
 Completed solderless USB Micro cable
 
 ### You will need:
