@@ -139,7 +139,7 @@ Feed the 7mm dia heatshrink over the metal jacket.
 ![Leave a few millimeters of overhang](https://i.imgur.com/KrlRxII.jpg)
 Leave a few millimeters of overhang so that the end wraps around the front of the metal jacket when shrunk.
 
-Assembly Complete!
+# Assembly Complete!
 
 ![Completed cable ends](https://i.imgur.com/60DISdD.jpg)
 You've now completed assembly of your solderless USB Micro cable.
