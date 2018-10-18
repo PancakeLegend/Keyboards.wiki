@@ -2,11 +2,11 @@
 
 ### You will need:
 
-Cigarette lighter
-Scissors
-Sharp knife
-Long nose pliers
-Heat gun
+* Cigarette lighter
+* Scissors
+* Sharp knife
+* Long nose pliers
+* Heat gun
 
 ### What's in the kit:
 
