@@ -73,3 +73,8 @@ Squeeze the USB-A connector together tightly.
 
 ![Push the metal jacket over the connector](https://i.imgur.com/hVKrgbG.jpg)
 Push the metal jacket over the connector. Take note of the orientation of the metal jacket and the connector. Push it all the way in until the end of the connector is flush with the end of the metal jacket.
+
+# 11.
+
+![Fold the metal arms around the cable with the long nose pliers](https://i.imgur.com/xcf3hyZ.jpg)
+Carefully fold the metal arms around the cable with the long nose pliers one at a time.
