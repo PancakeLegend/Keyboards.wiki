@@ -52,4 +52,4 @@ Separate the shielding from the wires.
 # 6.
 
 ![Twist the shielding together and splay the wires](https://i.imgur.com/BGRA6KR.jpg)
-Twist the shielding together and splay the wires. You will need to arrange the wires in order as shown, (Red > White > Yellow > Black) then cut them so that the ends are even.
+Twist the shielding together and splay the wires. You will need to arrange the wires in order as shown, (Red - White - Yellow - Black) then cut the minimum amount so that the ends are even.
