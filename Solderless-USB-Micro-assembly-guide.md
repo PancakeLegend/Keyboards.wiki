@@ -11,6 +11,7 @@
 ### What's in the kit:
 
 ![Solderless USB Micro Kit](https://i.imgur.com/EsYBOai.jpg)
+ Check that you have all the parts.
 
 * 2x 5mm Ø heatshrink
 * 10mm Ø heatshrink
