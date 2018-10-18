@@ -33,3 +33,8 @@ Cut the ends of the paracord with scissors to neaten them up and lightly singe t
 
 ![Inch the paracord over the cable](https://i.imgur.com/Ka2JsAm.jpg)
 Insert the cable into the end of the paracord then inch the cable through slowly through. Feed the paracord over the cable end a few centimeters at a time, then push the cord down the cable. This step may take some time.
+
+# 3.
+
+![Cut the paracord to length](https://i.imgur.com/VTImBkG.jpg)
+Cut the paracord to length so that the end are about 10mm from the ends of the cable when stretched out. Then feed the 5mm Ø heatshrink over the ends.
