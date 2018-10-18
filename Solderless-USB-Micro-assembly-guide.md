@@ -27,7 +27,7 @@
 # 1.
 
 ![Singe the ends of the paracord](https://i.imgur.com/VnEdsZK.jpg)
-Cut the ends of the paracord to neaten them up and lightly singe the ends with a cigarette lighter to prevent them from fraying.
+Cut the ends of the paracord with scissors to neaten them up and lightly singe the ends with a cigarette lighter to prevent them from fraying.
 
 # 2.
 
