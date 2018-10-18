@@ -88,3 +88,8 @@ Push the paracord and heatshrink up to the metal jacket then use the heat gun to
 
 ![Feed the 10mm dia heatshrink over the jacket](https://i.imgur.com/XbcxRgN.jpg)
 Feed the 10mm dia heatshrink over the jacket and shrink it with the heat gun.
+
+# 14.
+
+![Prepare the other end of the cable](https://i.imgur.com/owlSv0S.jpg)
+Prepare the other end of the cable using the same method as described in steps 4, 5, and 6.
