@@ -68,3 +68,8 @@ Wiggle the wires into the solderless USB-A connector. Take note of the orientati
 
 ![Squeeze the connector together tightly](https://i.imgur.com/3TeUjyU.jpg)
 Squeeze the USB-A connector together tightly.
+
+# 10.
+
+![Push the metal jacket over the connector](https://i.imgur.com/hVKrgbG.jpg)
+Push the metal jacket over the connector. Take note of the orientation of the metal jacket and the connector.
