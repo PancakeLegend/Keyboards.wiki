@@ -62,4 +62,4 @@ Feed the metal USB-A jacket onto the cable.
 # 8.
 
 ![Wiggle the wires into the solderless USB-A connector](https://i.imgur.com/VQP8hxo.jpg)
-Wiggle the wires into the solderless USB-A connector. Take note of the orientation of the connector.
+Wiggle the wires into the solderless USB-A connector. Take note of the orientation of the connector. Make sure that the wires go evenly and deeply into the connector.
