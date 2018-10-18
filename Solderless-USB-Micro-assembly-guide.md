@@ -7,6 +7,7 @@
 * Sharp knife
 * Long nose pliers
 * Heat gun
+* Sharp flat head screwdriver
 
 ### What's in the kit:
 
@@ -93,3 +94,9 @@ Feed the 10mm dia heatshrink over the jacket and shrink it with the heat gun.
 
 ![Prepare the other end of the cable](https://i.imgur.com/owlSv0S.jpg)
 Prepare the other end of the cable using the same method as described in steps 4, 5, and 6.
+
+# 15.
+
+![Open out the holes slightly](https://i.imgur.com/koEtMJ0.jpg)
+You may need to open out the holes slightly by inserting a knife tip or a small flat head screwdriver into the opening.
+
