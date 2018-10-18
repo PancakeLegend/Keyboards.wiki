@@ -137,7 +137,7 @@ Feed the 7mm dia heatshrink over the metal jacket.
 # 22.
 
 ![Leave a few millimeters of overhang](https://i.imgur.com/KrlRxII.jpg)
-Leave a few millimeters of overhang so that when shrunk the end wraps around the front of the metal jacket.
+Leave a few millimeters of overhang so that the end wraps around the front of the metal jacket when shrunk.
 
 Assembly Complete!
 
