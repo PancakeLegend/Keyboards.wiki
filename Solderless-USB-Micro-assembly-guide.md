@@ -23,3 +23,7 @@
 * 1.5 meters 4-strand shielded cable
 * 1.6 meters paracord
 
+# 1.
+
+![Singe the ends of the paracord](https://i.imgur.com/VnEdsZK.jpg)
+Cut the ends of the paracord to neaten them up and lightly singe the ends with a cigarette lighter to prevent them from fraying.
