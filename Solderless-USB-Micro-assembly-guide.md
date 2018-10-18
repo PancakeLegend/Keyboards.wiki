@@ -31,4 +31,4 @@ Cut the ends of the paracord to neaten them up and lightly singe the ends with a
 # 2.
 
 ![Inch the paracord over the cable](https://i.imgur.com/Ka2JsAm.jpg)
-Insert the cable into the end of the paracord then inch the cable through slowly through. This step may take some time.
+Insert the cable into the end of the paracord then inch the cable through slowly through. Feed the paracord over the cable end a few centimeters at a time, then push the cord down the cable. This step may take some time.
