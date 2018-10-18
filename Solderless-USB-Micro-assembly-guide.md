@@ -78,3 +78,8 @@ Push the metal jacket over the connector. Take note of the orientation of the me
 
 ![Fold the metal arms around the cable with the long nose pliers](https://i.imgur.com/xcf3hyZ.jpg)
 Carefully fold the metal arms around the cable with the long nose pliers one at a time.
+
+# 12.
+
+![Push the paracord and heatshrink up to the metal jacket](https://i.imgur.com/RQPVF9j.jpg)
+Push the paracord and heatshrink up to the metal jacket then use the heat gun to activate the heatshrink. Be careful not to overheat the paracord as it can melt.
