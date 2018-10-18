@@ -1,2 +1,25 @@
 ## Please read the entire guide before beginning assembly.
 
+### You will need:
+
+Cigarette lighter
+Scissors
+Sharp knife
+Long nose pliers
+Heat gun
+
+### What's in the kit:
+
+![Solderless USB Micro Kit](https://i.imgur.com/EsYBOai.jpg)
+
+2x 5mm Ø heatshrink
+10mm Ø heatshrink
+7mm Ø heatshrink
+USB-A solderless connector
+USB-A metal jacket
+USB Micro solderless connector
+USB Micro jacket lower
+USB Micro jacket upper
+1.5 meters 4-strand shielded cable
+1.6 meters paracord
+
