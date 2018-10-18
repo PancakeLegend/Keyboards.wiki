@@ -83,3 +83,8 @@ Carefully fold the metal arms around the cable with the long nose pliers one at 
 
 ![Push the paracord and heatshrink up to the metal jacket](https://i.imgur.com/RQPVF9j.jpg)
 Push the paracord and heatshrink up to the metal jacket then use the heat gun to activate the heatshrink. Be careful not to overheat the paracord as it can melt.
+
+# 13.
+
+![Feed the 10mm dia heatshrink over the jacket](https://i.imgur.com/XbcxRgN.jpg)
+Feed the 10mm dia heatshrink over the jacket and shrink it with the heat gun.
