@@ -5,6 +5,7 @@ Completed solderless USB Micro cable
 
 ### You will need:
 
+* Solderless USB Micro cable kit 
 * Cigarette lighter
 * Scissors
 * Sharp knife
@@ -12,7 +13,7 @@ Completed solderless USB Micro cable
 * Heat gun
 * Sharp flat head screwdriver
 
-### What's in the kit:
+### Kit contents:
 
 ![Solderless USB Micro Kit](https://i.imgur.com/EsYBOai.jpg)
  Check that you have all the parts.
