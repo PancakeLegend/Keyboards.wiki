@@ -61,6 +61,7 @@
 **2-2** Insert one row of diodes. Take note of the orientation of the PCB, insert the diodes from the side which has the component numbers printed. The end of the diode with the black line should be inserted into the holes with the square solder pads as shown. After you insert the diode, bend the legs out slightly on the other side to keep them in place when you flip the board over to solder.
 
 ![Solder the diodes](https://i.imgur.com/ymjkBsr.jpg)
-**2-3** Insert then solder the diodes one row at a time to prevent the legs getting in the way. After each row, use flush cutters to cut the legs close to the PCB.
+**2-3** Insert then solder the diodes one row at a time to prevent the legs getting in the way. Use flush cutters to cut the legs close to the PCB after soldering each row.
 
 # Prepare the Pro-Micro
+
