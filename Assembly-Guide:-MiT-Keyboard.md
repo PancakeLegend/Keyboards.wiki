@@ -79,4 +79,7 @@
 **4-2** Solder the pins at each end of the header from the top side. Flip the Pro-Micro over and check that all the pins are flush with the bottom surface of Pro-Micro PCB. Remove the header tool, flip the Pro-Micro back over and solder all the remaining pins.
 
 ![Cut then remove the header spacer](https://i.imgur.com/dqga4ya.jpg)
-**4-3** Cut the plastic header spacers with your flush cutters, then work them off the pins with a small screwdriver. This step can be difficult, so make sure to be careful and re-straighten any pins if you bend them in the process. 
+**4-3** Cut the plastic header pin spacers with your flush cutters, then work the spacers off the pins with a small screwdriver. This step can be difficult, so make sure to be careful and re-straighten any pins if you bend them in the process.
+
+![Place electrical tape on the underside of the Pro-Micro](https://i.imgur.com/rguTYhX.jpg)
+**4-4** Place electrical tape on the underside of the Pro-Micro.
