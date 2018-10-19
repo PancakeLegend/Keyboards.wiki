@@ -2,7 +2,7 @@
 
 ![Completed Keyboard](https://i.imgur.com/UJrK6nh.jpg)
 
-Assembly of the keyboard requires that the Solderless USB braided cable is already assembled. If don't have an assembled cable, [do that first](https://github.com/PancakeLegend/Keyboards/wiki/Assembly-guide:-Solderless-USB-Micro-cable). 
+Assembly of the keyboard requires that the Solderless USB braided cable is already assembled. If don't have an assembled cable, [do that first](https://github.com/PancakeLegend/Keyboards/wiki/Solderless-USB-Micro-cable:-Assembly-guide). 
 
 # You will need:
 
