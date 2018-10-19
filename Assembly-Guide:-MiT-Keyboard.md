@@ -83,3 +83,9 @@
 
 ![Place electrical tape on the underside of the Pro-Micro](https://i.imgur.com/rguTYhX.jpg)
 **4-4** Place electrical tape on the underside of the Pro-Micro.
+
+# 5. Solder the Pro-Micro into the PCB
+
+Before proceeding, do a visual inspection to check that all of your pins have good quality solder connections to the Pro-Micro.
+
+Note that plugging the USB cable into the Pro-Micro the first time can be difficult, so first make sure that it can be plugged and unplug normally before proceeding.
