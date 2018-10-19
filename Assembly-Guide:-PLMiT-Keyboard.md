@@ -14,7 +14,7 @@ Assembly of the keyboard requires that the Solderless USB braided cable is alrea
 * Small screwdriver
 * Tweezers
 * Micro USB cable
-* Nail clippers (possibly)
+* Nail clippers
 
 # What's in the kit:
 
@@ -26,16 +26,16 @@ Assembly of the keyboard requires that the Solderless USB braided cable is alrea
 * Paper insulator
 * Adhesive velvet foam base pad
 
-![Kit - Parts](https://i.imgur.com/mhtc83H.jpg)
+![Kit - Parts](https://i.imgur.com/wk68WqU.jpg)
 
 * Arduino Pro-Micro
 * Header pins
 * Header pin holder
 * USB support staple
+* USB cable clip
 * Diodes
 * Diode bending tool
 * Stabilizer parts
-* USB cable clip (not shown)
 
 # 1. Assemble and insert the stabilizer
 
