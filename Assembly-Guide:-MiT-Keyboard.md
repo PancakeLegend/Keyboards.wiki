@@ -62,3 +62,5 @@
 
 ![Solder the diodes](https://i.imgur.com/ymjkBsr.jpg)
 **2-3** Insert then solder the diodes one row at a time to prevent the legs getting in the way. After each row, use flush cutters to cut the legs close to the PCB.
+
+# Prepare the Pro-Micro
