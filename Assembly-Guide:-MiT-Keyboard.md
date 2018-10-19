@@ -38,3 +38,6 @@
 
 ![Insert the slider into the housing](https://i.imgur.com/GElYsMk.jpg)
 **1-1** Insert the slider up into the housing from the bottom. Take note of the orientation of the notch in the back of the slider.
+
+![Lube the stabilizer bar](https://i.imgur.com/yevEuC0.jpg)
+**1-2 If you wish to lube your stabilizer, add dielectric grease to the end of the stabilizer bar before inserting into the slider.
