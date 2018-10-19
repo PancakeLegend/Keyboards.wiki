@@ -43,4 +43,7 @@
 **1-2** If you wish to lube your stabilizer, add dielectric grease to the end of the stabilizer bar before inserting into the slider.
 
 ![Insert the stabilizer bar](https://i.imgur.com/K8qFwPm.jpg)
-**1-3** Insert the stabilizer bar through the front of the housing and into the slider. Once inserted, push it down into the clip at the front of the housing. Test that it moves freely and then repeat for the other side.
+**1-3** Insert the stabilizer bar through the front of the housing and into the slider. Once inserted, push it down into the clip at the front of the housing. Test that it moves freely then repeat for the other side.
+
+![Arrange the top plate and the stabilizer as shown.](https://i.imgur.com/SHELuAS.jpg)
+**1-4** Arrange the top plate and the stabilizer as shown.
