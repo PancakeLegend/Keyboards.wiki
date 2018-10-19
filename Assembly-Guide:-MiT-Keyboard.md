@@ -34,7 +34,7 @@
 * Diode bending tool
 * Stabilizer parts
 
-# 1. Assemble the stabilizer
+# 1. Assemble and insert the stabilizer
 
 ![Insert the slider into the housing](https://i.imgur.com/GElYsMk.jpg)
 **1-1** Insert the slider up into the housing from the bottom. Take note of the orientation of the notch in the back of the slider.
