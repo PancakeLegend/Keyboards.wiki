@@ -91,4 +91,4 @@ Before proceeding, do a visual inspection to check that all of your pins have go
 Note that plugging the USB cable into the Pro-Micro the first time can be difficult, so first make sure that it can be plugged and unplug normally before proceeding.
 
 ![Dry fit](https://i.imgur.com/xQVaMy5.jpg)
-**5-1** Perform a dry-fit of the Pro-Micro. With the Pro-Micro inserted, the cable clip, USB cable, and with the stainless steel sandwich plate in place, check that the Pro-Micro doesn't sit proud of the stainless steel plate. If it isn't flush with the plate, use a small screwdriver to gently adjust the shape of the USB support staple.
+**5-1** Perform a dry-fit of the Pro-Micro. With the Pro-Micro inserted, the cable clip, USB cable, and with the stainless steel sandwich plate in place, check that the Pro-Micro doesn't sit proud of the stainless steel plate. If it isn't flush with the plate, use a small screwdriver to gently adjust the shape of the USB support staple until it can fit together neatly.
