@@ -53,3 +53,6 @@
 **1-4b** Insert the stabilizer into the top plate as shown, then push down at the front to lock it in place.
 
 # 2. Diodes
+
+![Bending diodes](https://i.imgur.com/XUVTRvt.jpg)
+**2-1** Cut the diode strip into pairs.  Place a pair on top of the diode bending tool, then fold over the legs at the same time with the other hand. Repeat until all the diodes are bent.
