@@ -128,7 +128,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 **7-4** Solder one pin from each switch. 
 
 ![Solder one pin from each switch](https://i.imgur.com/iOpiJG3.jpg)
-**7-5** Go back through the switches and re-melt the solder on that one pin and tightly squeeze the switches and the layers of the keyboard together so that sit together squarely and neatly. Then solder the second pin of each of the switches.
+**7-5** Go back through the switches and re-melt the solder on the first pin and tightly squeeze the switch and the layers of the keyboard together so that sit together squarely and neatly. Then solder the second pin of each of the switches.
 
 **7-6** Insert all the remaining switches. Be careful to check that the pins are straight before inserting and that they don't bend over during the process. Check that both pins of each switch have come through as you insert them.
 
