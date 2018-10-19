@@ -33,6 +33,7 @@
 * Diodes
 * Diode bending tool
 * Stabilizer parts
+* USB cable clip (not shown)
 
 # 1. Assemble and insert the stabilizer
 
