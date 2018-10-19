@@ -99,4 +99,4 @@ Note that plugging the USB cable into the Pro-Micro the first time can be diffic
 **5-2** With all the parts of the dry fit from the previous step again in place, flip the board over on the table and solder the 4 corner pins of the Pro-Micro. Apply some pressure to the top of the PCB to keep everything in place. This step is done like this to make sure that the cable can be properly inserted and removed after the Pro-Micro is soldered in place.
 
 ![Solder the remaining pins](https://i.imgur.com/T8vK7L6.jpg)
-**5-3** Remove the USB cable and clip. Solder the remaining pins of the Pro-Micro and cut the pins with flush cutters.
+**5-3** Remove the USB cable and clip. Solder the remaining pins of the Pro-Micro then cut the pins with flush cutters.
