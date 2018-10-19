@@ -125,7 +125,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 **7-2** Insert a few switches into the top plate starting with the corners and a few scattered in the middle. Make sure that they are rotated correctly for them to fit into the PCB. Flip the top plate over and put the stainless steel sandwich layer in place. Check that the pins are not bent over.
 
 ![Paper insulator and PCB](https://i.imgur.com/1SGrh95.jpg)
-**7-3** Align the paper insulating layer on top of the stainless steel plate before putting the PCB on top. You may need to wiggle the PCB to get it to fall into place. If it doesn't go on easily, check that the switches are oriented correctly to be received in the holes and that all pins are fully upright. When the PCB is in place, check that both pins of each switch is poking through the PCB.
+**7-3** Align the paper insulating layer on top of the stainless steel plate before putting the PCB on top. You may need to wiggle the PCB to get it to fall into place. If it doesn't go on easily, check that the switches are oriented correctly to be received in the holes and that all pins are fully upright. When the PCB is in place, check that both pins of each switch are poking through the PCB.
 
 **7-4** Solder one pin from each switch. 
 
