@@ -141,7 +141,17 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 **8-2** Starting from the opposite end of the Pro-Micro, peel the backing enough to reveal the first column of switches.
 
+![Attach the foam pad](https://i.imgur.com/LGyyloB.jpg)
+**8-3** Carefully align the holes for the first column of switch stems over the stems and lightly press down the pad.
 
+**8-4** Proceed to slowly peel the backing, align the holes then press the pad into position one column at a time until the pad if fully attached.
 
+**8-5** Press the entire pad down firmly.
+
+# Congratulations
+
+![Completed Keyboard](https://i.imgur.com/2E8flBE.jpg)
+
+Time to find some great keycaps to go with that.
 
 
