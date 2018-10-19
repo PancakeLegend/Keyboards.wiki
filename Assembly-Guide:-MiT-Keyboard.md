@@ -123,6 +123,20 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 **7-2** Insert a few switches into the top plate starting with the corners and a few scattered in the middle. Make sure that they are rotated correctly for them to fit into the PCB. Flip the top plate over on the table and put the stainless steel sandwich layer in place. Check that the pins are not bent over.
 
 ![Paper insulator and PCB](https://i.imgur.com/1SGrh95.jpg)
-**7-3** Align the paper insulating layer on top of the stainless steel plate before putting the PCB on top. You may need to wiggle the PCB to get it to fall into place. If it doesn't go on easily, check that the switches are oriented correctly and that all pins are fully upright. 
+**7-3** Align the paper insulating layer on top of the stainless steel plate before putting the PCB on top. You may need to wiggle the PCB to get it to fall into place. If it doesn't go on easily, check that the switches are oriented correctly to be received in the holes and that all pins are fully upright. When the PCB is in place, check that both pins of each switch is poking through the PCB.
+
+**7-4** Solder one pin from each switch. 
+
+![Solder one pin from each switch](https://i.imgur.com/iOpiJG3.jpg)
+**7-5** Go back through the switches and re-melt the solder on that one pin and tightly squeeze the switches and the layers of the keyboard together so that sit together squarely and neatly. Then solder the second pin of each of the switches.
+
+**7-6** Insert all the remaining switches. Be careful to check that the pins are straight before inserting and that they don't bend over during the process. Check that both pins of each switch have come through as you insert them.
+
+**7-7** Repeat steps 7-4 and 7-5 for all the remaining switches.
+
+# 8. Attaching the foam base pad
+
+
+
 
 
