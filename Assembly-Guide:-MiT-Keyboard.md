@@ -1,3 +1,34 @@
 ## Please read the entire guide before beginning assembly
 
 ![Completed Keyboard](https://i.imgur.com/UJrK6nh.jpg)
+
+# You will need:
+
+PLMiT Keyboard Kit
+Soldering iron and solder
+Flush cutters
+A hard surface
+Electrical tape
+Small screwdriver
+Tweezers
+Micro USB cable
+
+What's in the kit:
+
+![Kit - Layers](https://i.imgur.com/OvMLE6D.jpg)
+
+* PCB
+* Top Plate
+* Stainless Steel sandwich layer
+* Paper insulator
+* Adhesive velvet foam base pad
+
+![Kit - Parts](https://i.imgur.com/mhtc83H.jpg)
+
+* Arduino Pro-Micro
+* Header pins
+* Header pin holder
+* USB support staple
+* Diodes
+* Diode bending tool
+* Stabilizer parts
