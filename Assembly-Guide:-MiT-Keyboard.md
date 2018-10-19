@@ -66,7 +66,7 @@
 # 3. The USB support staple
 
 ![Insert the staple](https://i.imgur.com/A2Jrtso.jpg)
-**3-1** Insert the staple into the holes with the square solder pads as shown. Take not of the orientation of the board. Solder the staple in making sure that it is all the way in then cut the legs with flush cutters.
+**3-1** Insert the staple into the holes with the square solder pads as shown. Take not of the orientation of the board. Solder the staple in from the bottom making sure that it is inserted all the way in then cut the legs with flush cutters.
 
 
 
