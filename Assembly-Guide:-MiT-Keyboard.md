@@ -109,3 +109,13 @@ Note that plugging the USB cable into the Pro-Micro the first time can be diffic
 ![Success](https://i.imgur.com/LttjqYz.jpg)
 **6-2** Using a bent piece of wire, carefully short the pads of each key. If everything is working you should see the keys of the on-screen keyboard turning green as you short the switch pads. Do a little chair dance.
 
+Note that the layer keys won't trigger, however when used in conjunction with other keys will trigger those keys as proof that the layer key is functional. The Window/Command key will be intercepted by the system.
+
+If any key doesn't trigger, check that the diode is soldered in and oriented correctly. Check that all the solder joints of the Pro-Micro are of good quality.
+
+
+# 7. Switches
+
+![Remove PCB mount plastic pins](https://i.imgur.com/LHJ2OOh.jpg)
+**7-1 The PCB is designed for plate mount switches, however the only difference between plate mount and PCB mount switches are 2 small plastic locating pins on the bottom which are easily removed with flush cutters, nail clippers, or a sharp knife. Check which type you have and remove the plastic pins if necessary.
+
