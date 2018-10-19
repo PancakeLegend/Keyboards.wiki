@@ -152,7 +152,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 ![Completed Keyboard](https://i.imgur.com/2E8flBE.jpg)
 
-Your keyboard is nearly complete. Time to find some great keycaps to go with that!
+Your keyboard is nearly complete. Time to find some great keycaps to go with it!
 
 
 
