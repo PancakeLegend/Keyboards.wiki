@@ -4,14 +4,15 @@
 
 # You will need:
 
-PLMiT Keyboard Kit
-Soldering iron and solder
-Flush cutters
-A hard surface
-Electrical tape
-Small screwdriver
-Tweezers
-Micro USB cable
+* PLMiT Keyboard Kit
+* Soldering iron and solder
+* Flush cutters
+* A hard surface
+* Electrical tape
+* Small screwdriver
+* Tweezers
+* Micro USB cable
+* Nail clippers (possibly)
 
 What's in the kit:
 
