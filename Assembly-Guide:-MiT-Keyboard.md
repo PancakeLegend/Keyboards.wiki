@@ -136,6 +136,11 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 # 8. Attaching the foam base pad
 
+![Remove the holes](https://i.imgur.com/CK2PUeS.jpg)
+**8-1** With tweezers, remove all the small circle cutouts for the switch stems from the foam pad. Put the USB clip in place before proceeding.
+
+**8-2** Starting from the opposite end of the Pro-Micro, peel the backing enough to reveal the first column of switches.
+
 
 
 
