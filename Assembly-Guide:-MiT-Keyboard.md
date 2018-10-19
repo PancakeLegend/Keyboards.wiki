@@ -50,3 +50,5 @@
 
 ![Insert the stabilizer](https://i.imgur.com/gKxaVa7.jpg)
 **1-4b** Insert the stabilizer into the top plate as shown, then push down at the front to lock it in place.
+
+# 02 Diodes
