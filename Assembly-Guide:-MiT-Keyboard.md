@@ -100,3 +100,8 @@ Note that plugging the USB cable into the Pro-Micro the first time can be diffic
 
 ![Solder the remaining pins](https://i.imgur.com/T8vK7L6.jpg)
 **5-3** Remove the USB cable and clip. Solder the remaining pins of the Pro-Micro then cut the pins with flush cutters.
+
+# 6. Test that it's working
+
+**6-1 Connect your keyboard to an internet connected computer and go to http://keyboardchecker.com/
+
