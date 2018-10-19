@@ -55,4 +55,4 @@
 # 2. Diodes
 
 ![Bending diodes](https://i.imgur.com/XUVTRvt.jpg)
-**2-1** Cut the diode strip into pairs.  Place a pair on top of the diode bending tool, then fold over the legs at the same time with the other hand. Repeat until all the diodes are bent.
+**2-1** Cut the diode strip into pairs.  Place a pair on top of the diode bending tool, then fold over all 4 legs at the same time with the other hand. Repeat until all the diodes are bent.
