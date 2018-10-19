@@ -14,7 +14,7 @@
 * Micro USB cable
 * Nail clippers (possibly)
 
-What's in the kit:
+# What's in the kit:
 
 ![Kit - Layers](https://i.imgur.com/OvMLE6D.jpg)
 
@@ -33,3 +33,6 @@ What's in the kit:
 * Diodes
 * Diode bending tool
 * Stabilizer parts
+
+# 1. Assemble the stabilizer
+
