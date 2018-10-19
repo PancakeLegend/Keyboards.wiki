@@ -63,5 +63,12 @@
 ![Solder the diodes](https://i.imgur.com/ymjkBsr.jpg)
 **2-3** Insert then solder the diodes one row at a time to prevent the legs getting in the way. Use flush cutters to cut the legs close to the PCB after soldering each row.
 
+# 3. The staple
+
+![Insert the staple](https://i.imgur.com/A2Jrtso.jpg)
+**3-1** Insert the staple into the holes with the square solder pads as shown. Take not of the orientation of the board. Solder the staple in making sure that it is all the way in then cut the legs with flush cutters.
+
+
+
 # Prepare the Pro-Micro
 
