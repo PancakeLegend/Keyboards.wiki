@@ -102,7 +102,7 @@ Prepare the other end of the cable using the same method as described in steps 4
 # 15.
 
 ![Open out the holes slightly](https://i.imgur.com/koEtMJ0.jpg)
-You may need to open out the holes slightly by inserting a knife tip or a small, sharp flat head screwdriver into the opening.
+You will need to open out the holes slightly by inserting a knife tip or a small, sharp flat head screwdriver into the opening.
 
 # 16.
 
