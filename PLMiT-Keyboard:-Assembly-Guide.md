@@ -111,7 +111,7 @@ Note that plugging the USB cable into the Pro-Micro the first time can be diffic
 ![Success](https://i.imgur.com/xhwh4b4.jpg)
 **6-2** Using a bent piece of wire, carefully short the pads of each key. If everything is working you should see the keys of the on-screen keyboard turning green as you short the switch pads. Do a little chair dance.
 
-Note that the layer keys won't trigger, however when used in conjunction with other keys will trigger those keys as proof that the layer key is functional. The Window/Command key will be intercepted by the system.
+Note that the layer keys won't trigger, however when used in conjunction with other keys will trigger those keys as proof that the layer key is functional. The Window/Command key may be intercepted by the system.
 
 If any key doesn't trigger, check that the diode is soldered in and oriented correctly. Check that all the solder joints of the Pro-Micro are of good quality.
 
