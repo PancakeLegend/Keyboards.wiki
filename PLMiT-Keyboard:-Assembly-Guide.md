@@ -83,9 +83,9 @@ The purpose of the staple is to prevent the USB jack on the Pro-Micro from being
 **4-2** Solder the pins at each end of the header from the top side. Flip the Pro-Micro over and check that all the pins are flush with the bottom surface of Pro-Micro PCB. Remove the header tool, flip the Pro-Micro back over and solder all the remaining pins.
 
 ![Cut then remove the header spacer](https://i.imgur.com/dqga4ya.jpg)
-**4-3** Cut the plastic header pin spacers with your flush cutters, then work the spacers off the pins with a small screwdriver. This step can be difficult, so make sure to be careful and re-straighten any pins if you bend them in the process.
+**4-3** Cut the plastic header pin spacers with your flush cutters, then work the spacers off the pins with a small screwdriver. 
 
-**Caution:** This process requires significant force to be applied near a delicate component. Be careful and remain patient. Slowly work the spacers off.
+**Caution:** This step can be difficult, it requires significant force to be applied near a delicate component. Be careful and remain patient, slowly work the spacers off. After removal of the spacers, re-straighten any bent pins with long nose pliers if necessary.
 
 ![Place electrical tape on the underside of the Pro-Micro](https://i.imgur.com/rguTYhX.jpg)
 **4-4** Place electrical tape on the underside of the Pro-Micro.
