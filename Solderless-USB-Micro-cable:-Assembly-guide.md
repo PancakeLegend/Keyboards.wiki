@@ -122,7 +122,7 @@ Place the connector into the bottom side of the metal jacket.
 # 19.
 
 ![Clip the top side of the metal jacket in place](https://i.imgur.com/SGwVZkD.jpg)
-Clip the top side of the metal jacket in place and fold the arms over.
+Push the paracord up to the jacket, then clip the top side of the metal jacket in place and fold the arms over. 
 
 # 20.
 
