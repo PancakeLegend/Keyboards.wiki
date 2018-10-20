@@ -85,6 +85,8 @@ The purpose of the staple is to prevent the USB jack on the Pro-Micro from being
 ![Cut then remove the header spacer](https://i.imgur.com/dqga4ya.jpg)
 **4-3** Cut the plastic header pin spacers with your flush cutters, then work the spacers off the pins with a small screwdriver. This step can be difficult, so make sure to be careful and re-straighten any pins if you bend them in the process.
 
+**Caution:** This process requires significant force to be applied near a delicate component. Be careful and remain patient. Slowly work the spacers off.
+
 ![Place electrical tape on the underside of the Pro-Micro](https://i.imgur.com/rguTYhX.jpg)
 **4-4** Place electrical tape on the underside of the Pro-Micro.
 
@@ -121,7 +123,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 ![Remove PCB mount plastic pins](https://i.imgur.com/LHJ2OOh.jpg)
 **7-1** The PCB is designed for plate mount switches, however the only difference between plate mount and PCB mount switches are 2 small plastic locating pins on the bottom to the sides which are easily removed with flush cutters, nail clippers, or a sharp knife. Check which type you have and remove the small plastic pins if necessary. **DO NOT** remove the larger switch stem or metal pins.
 
-**Caution:** If the locating pins aren't removed very close to flush, the remaining dag may prevent the keyboard from fitting together neatly, so take your time and inspect each switch as you go.
+**Caution:** If the locating pins aren't removed very close to flush, the remaining dag may prevent the keyboard from fitting together neatly. Take your time and inspect each switch as you go.
 
 ![Insert some switches then flip the board over](https://i.imgur.com/kF6Lo5e.jpg)
 **7-2** Insert a few switches into the top plate starting with the corners and a few scattered in the middle. Make sure that they are rotated correctly for them to fit into the PCB. Flip the top plate over and put the stainless steel sandwich layer in place. Check that the pins are not bent over.
