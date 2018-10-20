@@ -77,7 +77,7 @@ The purpose of the staple is to prevent the USB jack on the Pro-Micro from being
 # 4. Prepare the Pro-Micro
 
 ![Use the holder to keep the headers in place for soldering](https://i.imgur.com/dYky8iA.jpg)
-**4-1** Insert the header pins into the header pin tool to hold them in place for soldering. Place the Pro-Micro and headers on a flat hard work surface such as metal or a hard, flat wooden board.
+**4-1** Insert the header pins into the header pin tool to hold them in place for soldering. The pins don't need to go all the way in to the holder, just enough for them to stay in place. Put the Pro-Micro and headers on a flat hard work surface such as metal or a hard, flat wooden board.
 
 ![Check the pins are flush with the bottom](https://i.imgur.com/J3Sjm8i.jpg)
 **4-2** Solder the pins at each end of the header from the top side. Flip the Pro-Micro over and check that all the pins are flush with the bottom surface of Pro-Micro PCB. Remove the header tool, flip the Pro-Micro back over and solder all the remaining pins.
