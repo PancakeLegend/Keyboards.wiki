@@ -52,7 +52,7 @@ Assembly of the keyboard requires that the Solderless USB braided cable is alrea
 **1-4** Arrange the top plate and the stabilizer as shown.
 
 ![Insert the stabilizer](https://i.imgur.com/gKxaVa7.jpg)
-**1-5** Insert the stabilizer into the top plate as shown, then push down at the front to lock it in place.
+**1-5** Insert the stabilizer into the top plate with the bar underneath and the clip above the plate, then push down at the front to lock it in place.
 
 # 2. Diodes
 
