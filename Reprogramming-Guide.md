@@ -11,3 +11,15 @@ Change it to your liking. Add layers, macros, or just rearrange a few keys. Just
 Save your layout in the **Settings** tab.
 
 Go to the **Compile** tab to download your updated firmware **.hex** file.
+
+# Flashing the Firmware
+
+## Windows
+
+On Windows use AVRDudess to flash your keyboard, but we need to do some things first.
+
+Install Bash Shell [Guide]
+Install WinAVR [Download]
+Install AVRDudess [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
+
+
