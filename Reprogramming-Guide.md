@@ -24,12 +24,12 @@ On Windows use AVRDudess to flash your keyboard, but we need to do some things f
 
 **3.** Install AVRDudess [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
 
-**4.** Copy the four **libusb0** files from your WinAVR installation...
+**4.** Copy the four **libusb0** files from your **WinAVR** installation folder...
 
 ![WinAVR Folder](https://i.imgur.com/bEYz3uO.png)
 
 
-**5.** ...and paste them into your AVRDudess installation folder.
+**5.** ...and paste them into your **AVRDudess** installation folder.
 
 ![AVRDudess Folder](https://i.imgur.com/9lrj6nO.png)
 
