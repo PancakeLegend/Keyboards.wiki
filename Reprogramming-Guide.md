@@ -20,11 +20,11 @@ On Windows use AVRDudess to flash your keyboard, but we need to do some things f
 
 ### Setup
 
-**1.** Install Bash Shell [[Guide]](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
+**1.** Install **Bash Shell** [[Guide]](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
 
-**2.** Install WinAVR [[Download]](https://sourceforge.net/projects/winavr/)
+**2.** Install **WinAVR** [[Download]](https://sourceforge.net/projects/winavr/)
 
-**3.** Install AVRDudess [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
+**3.** Install **AVRDudess** [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
 
 **4.** Copy the four **libusb0** files from your **WinAVR** installation folder...
 
