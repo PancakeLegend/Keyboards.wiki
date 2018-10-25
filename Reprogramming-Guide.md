@@ -16,7 +16,7 @@ Go to the **Compile** tab to download your updated firmware **.hex** file.
 
 ## Windows
 
-On Windows use AVRDudess to flash your keyboard, but we need to do some things first.
+On Windows use **AVRDudess** to flash your keyboard, but we need to do some things first.
 
 ### Setup
 
