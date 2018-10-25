@@ -18,10 +18,10 @@ Go to the **Compile** tab to download your updated firmware **.hex** file.
 
 On Windows use AVRDudess to flash your keyboard, but we need to do some things first.
 
-Install Bash Shell [[Guide]](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
+**1.** Install Bash Shell [[Guide]](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/)
 
-Install WinAVR [[Download]](https://sourceforge.net/projects/winavr/)
+**2.** Install WinAVR [[Download]](https://sourceforge.net/projects/winavr/)
 
-Install AVRDudess [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
+**3.** Install AVRDudess [[Download]](http://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/)
 
 
