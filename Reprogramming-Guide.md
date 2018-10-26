@@ -4,7 +4,7 @@ If you've never flashed a micro-controller, this may be daunting. Flashing from 
 
 # Changing the Keymap
 
-Keymap and Firmware files for your keyboard are located in the Code tab of this Repo. Upload the Keymap file to the [Keyboard Firmware Builder website](http://kbfirmware.com/).
+Keymap and Firmware files for your keyboard are located in the Code tab of this Repo. Upload the Keymap file for your keyboard to the [Keyboard Firmware Builder website](http://kbfirmware.com/).
 
 Change it to your liking. Add layers, macros, or just rearrange a few keys. Just don't change anything in the **Wiring** or **Pins** tabs as this can result in a non-funcional keyboard.
 
