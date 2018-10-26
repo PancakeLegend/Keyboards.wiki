@@ -18,7 +18,7 @@ Save your layout in the **Settings** tab.
 
 Go to the **Compile** tab to download your updated firmware **.hex** file.
 
-The configuation options of QMK are deep. To get the most out of QMK and the Keyboard Firmware Builder tool, you will need to look into the [QMK documentation](https://docs.qmk.fm/#/features). Understanding the [list of all the Keycodes](https://docs.qmk.fm/#/keycodes) will helpful to you. 
+The configuation options of QMK are deep. To get the most out of QMK and the Keyboard Firmware Builder tool you will need to look into the [QMK documentation](https://docs.qmk.fm/#/features). Understanding the [list of all the Keycodes](https://docs.qmk.fm/#/keycodes) will helpful to you. 
 
 # Flashing the Firmware
 
