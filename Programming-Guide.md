@@ -59,4 +59,4 @@ On Windows use **AVRDudess** to flash your keyboard, but first we need to set it
 
 ## Congratulations
 
-You've now updated the firmware on your keyboard!
+You've now updated your keyboard firmware!
