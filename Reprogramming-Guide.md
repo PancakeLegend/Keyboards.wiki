@@ -53,11 +53,9 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ![AVRDudess 03](https://i.imgur.com/AppxZQZ.png)
 
-**10.**  Press the big **Program!** button.
+**10.**  Press the big **Program!** button. It only takes a few seconds to write the firmware to your keyboard.
 
 ![Program!](https://i.imgur.com/OCPGTBf.png)
-
-It only takes a few seconds to write the firmware to your keyboard.
 
 ## Congratulations
 
