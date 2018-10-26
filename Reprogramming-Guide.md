@@ -41,7 +41,7 @@ On Windows use **AVRDudess** to flash your keyboard, but first we need to set it
 
 ![AVRDudess 01](https://i.imgur.com/ALl6vle.png)
 
-**7.** Before putting your keyboard into bootloader mode, check which COM port your keyboard is connected to in the **Port** dropdown.
+**7.** Before putting your keyboard into bootloader mode, check the **Port** dropdown to see which COM port connections currently exist.
 
 ![AVRDudess 02](https://i.imgur.com/4FPLSlL.png)
 
