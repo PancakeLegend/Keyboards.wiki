@@ -49,7 +49,7 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ![Keyboard Reset Pins](https://i.imgur.com/h5n1heN.jpg)
 
-**9.** Go to the **Port** dropdown again and you will see a new connection. In this case it's COM10, but yours may be different and it may change. Select it.
+**9.** Go to the **Port** dropdown again and you will see a new connection now that the keyboard is in bootloader mode. In this case it's COM10, but yours may be different and it may change. Select it.
 
 ![AVRDudess 03](https://i.imgur.com/AppxZQZ.png)
 
