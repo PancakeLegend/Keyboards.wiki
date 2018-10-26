@@ -45,7 +45,7 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ![AVRDudess 02](https://i.imgur.com/4FPLSlL.png)
 
-**7b.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode. The keyboard will remain in bootloader mode for only 8 seconds if it doesn't start the flashing process, so the next step needs to be performed quickly.
+**7b.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode. The keyboard will remain in bootloader mode for only 8 seconds if it doesn't start the flashing process, so the next 2 steps needs to be performed quickly.
 
 ![Keyboard Reset Pins](https://i.imgur.com/h5n1heN.jpg)
 
