@@ -41,11 +41,17 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ![AVRDudess 01](https://i.imgur.com/cYQSElh.png)
 
-**7a.** Before putting your keyboard into bootloader mode, check which port your keyboard is connected to.
+**7a.** Before putting your keyboard into bootloader mode, check which COM port your keyboard is connected to in the **Port** dropdown.
 
 ![AVRDudess 02](https://i.imgur.com/iGpOhtq.png)
 
-**7b.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode.
+**7b.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode. The keyboard will remain in bootloader mode for only 8 seconds if it doesn't start the flashing process, so the next step needs to be performed quickly.
 
 ![Keyboard Reset Pins](https://i.imgur.com/h5n1heN.jpg)
+
+**8.** Go to the **Port** dropdown again and you will see a new connection. In this case it's COM10, but yours may be different and it may change. Select it then press the big **Program!** button.
+
+![AVRDudess 03](https://i.imgur.com/e5taZTU.png)
+![Program!](https://i.imgur.com/X6wPrL2.png)
+
 
