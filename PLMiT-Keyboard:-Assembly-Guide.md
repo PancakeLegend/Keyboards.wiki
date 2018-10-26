@@ -2,6 +2,9 @@
 
 ![Completed Keyboard](https://i.imgur.com/UJrK6nh.jpg)
 
+**Estimated assembly time:** 3-4 hours
+Take your time, pay attention to each step.
+
 Assembly of the keyboard requires that the Solderless USB braided cable is already assembled. If you don't have an assembled cable, [do that first](https://github.com/PancakeLegend/Keyboards/wiki/Solderless-USB-Micro-cable:-Assembly-guide). 
 
 # You will need:
