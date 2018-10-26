@@ -10,13 +10,15 @@ Keymap and Firmware files for your keyboard are located in the Code tab of this 
 
 Change it to your liking. Add layers, macros, or just rearrange a few keys. Just don't change anything in the **Wiring** or **Pins** tabs as this can result in a non-functional keyboard after flashing.
 
-To change the function of a key, go to the **Keymap** tab and click the key you want to change in the layout. Then either press the key that you want it to be on your keyboard, or go into the configuration. The configuation options are deep. To get the most out of QMK and the Keyboard Firmware Builder tool, you will need to look into the [QMK documentation](https://docs.qmk.fm/#/features). Understanding the [list of all the Keycodes](https://docs.qmk.fm/#/keycodes) will be of most use to you. 
+To change the function of a key, go to the **Keymap** tab and click the key you want to change in the layout. Then either press the key that you want it to be on your keyboard, or go into the configuration.
 
 ![Change your keymap](https://i.imgur.com/rgNEqTk.png)
 
 Save your layout in the **Settings** tab.
 
 Go to the **Compile** tab to download your updated firmware **.hex** file.
+
+The configuation options of QMK are deep. To get the most out of QMK and the Keyboard Firmware Builder tool, you will need to look into the [QMK documentation](https://docs.qmk.fm/#/features). Understanding the [list of all the Keycodes](https://docs.qmk.fm/#/keycodes) will be of most use to you. 
 
 # Flashing the Firmware
 
