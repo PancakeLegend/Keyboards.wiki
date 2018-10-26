@@ -61,3 +61,4 @@ It only takes a few seconds to write the firmware to your keyboard.
 
 ## Congratulations
 
+You've now updated the firmware on your keyboard!
