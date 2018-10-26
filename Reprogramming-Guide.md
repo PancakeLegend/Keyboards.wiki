@@ -35,3 +35,17 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ![AVRDudess Folder](https://i.imgur.com/9lrj6nO.png)
 
+### Flashing with AVRDudess
+
+**6.** In AVRDudess, change the **Programmer** and **MCU** dropdown to match the following image, and select the .hex file that you want to flash to your keyboard.
+
+![AVRDudess 01](https://i.imgur.com/cYQSElh.png)
+
+**7a.** Before putting your keyboard into bootloader mode, check which port your keyboard is connected to.
+
+![AVRDudess 02](https://i.imgur.com/iGpOhtq.png)
+
+**7b.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode.
+
+![Keyboard Reset Pins](https://i.imgur.com/h5n1heN.jpg)
+
