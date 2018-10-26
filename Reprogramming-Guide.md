@@ -45,7 +45,7 @@ On Windows use **AVRDudess** to flash your keyboard, but first we need to set it
 
 ![AVRDudess 02](https://i.imgur.com/4FPLSlL.png)
 
-**8.** Short the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode. These 2 pins are the Ground (GND) and Reset (RST) pins of the Pro-Micro. The keyboard will remain in bootloader mode for only 8 seconds if it doesn't start the flashing process, so the next 2 steps need to be performed quickly.
+**8.** Briefly connect the exposed pins on the underside of your keyboard with something metal to put it into bootloader mode. These 2 pins are the Ground (GND) and Reset (RST) pins of the Pro-Micro. The keyboard will remain in bootloader mode for only 8 seconds if it doesn't start the flashing process, so the next 2 steps need to be performed quickly.
 
 ![Keyboard Reset Pins](https://i.imgur.com/h5n1heN.jpg)
 
