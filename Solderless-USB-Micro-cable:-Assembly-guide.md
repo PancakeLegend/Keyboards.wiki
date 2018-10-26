@@ -1,7 +1,8 @@
 ## Please read the entire guide before beginning assembly.
 
 ![Completed cable](https://i.imgur.com/kwcXyd3.jpg)
-Completed solderless USB Micro cable
+
+Estimated assembly time: 30-40 mins
 
 ### You will need:
 
