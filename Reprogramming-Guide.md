@@ -37,7 +37,7 @@ On Windows use **AVRDudess** to flash your keyboard, but we need to do some thin
 
 ### Flashing with AVRDudess
 
-**6.** In AVRDudess, change the **Programmer** and **MCU** dropdown to match the following image, and select the .hex file that you want to flash to your keyboard.
+**6.** In AVRDudess, change the **Programmer** and **MCU** dropdowns to match the following image, and select the .hex file that you want to flash to your keyboard.
 
 ![AVRDudess 01](https://i.imgur.com/ALl6vle.png)
 
