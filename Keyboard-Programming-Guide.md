@@ -1,3 +1,5 @@
+![Pancake Legend Seal](https://github.com/PancakeLegend/Keyboards/blob/master/Pancake%20Legend%20Seal.svg)
+
 ## Warning: Reprogram your keyboard at your own risk.
 
 If you've never flashed a micro-controller, this may be daunting. Flashing from a Windows computer can be difficult.
