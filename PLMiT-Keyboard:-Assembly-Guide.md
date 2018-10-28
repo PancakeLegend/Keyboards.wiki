@@ -154,7 +154,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 ![Attach the foam pad](https://i.imgur.com/LGyyloB.jpg)
 **8-3** Carefully align the holes for the first column of switch stems over the stems and lightly press down the pad.
 
-**8-4** Proceed to slowly peel the backing, align the holes then press the pad into position one column at a time until the pad if fully attached.
+**8-4** Proceed to slowly peel the backing, align the holes to the stems then press the pad into position one column at a time until the pad if fully attached. You may need to lightly stretch or push the foam as you go to maintain alignment with the holes and the stems. 
 
 **8-5** Press the entire pad down firmly.
 
