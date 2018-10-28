@@ -2,7 +2,7 @@
 
 ## Warning: Reprogram your keyboard at your own risk.
 
-If you've never flashed a micro-controller, this may be daunting. Flashing from a Windows computer can be difficult.
+If you've never flashed a micro-controller, this may be daunting.
 
 # Changing the Keymap
 
