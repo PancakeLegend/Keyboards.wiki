@@ -1,3 +1,5 @@
+![Pancake Legend Seal](https://github.com/PancakeLegend/Keyboards/blob/master/Pancake%20Legend%20Seal.svg)
+
 ## Please read the entire guide before beginning assembly
 
 ![Completed Keyboard](https://i.imgur.com/UJrK6nh.jpg)
