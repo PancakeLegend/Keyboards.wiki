@@ -4,7 +4,7 @@
 
 ![Completed cable](https://i.imgur.com/kwcXyd3.jpg)
 
-**Estimated assembly time:** 30-40 mins
+**Estimated assembly time:** 30 mins
 
 ### You will need:
 
