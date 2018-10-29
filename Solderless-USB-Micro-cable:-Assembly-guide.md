@@ -14,7 +14,6 @@
 * Sharp knife
 * Long nose pliers
 * Heat gun
-* Sharp flat head screwdriver
 
 ### Kit contents:
 
