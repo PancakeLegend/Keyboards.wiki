@@ -31,6 +31,8 @@
 * 1.5 meters 4-strand shielded cable
 * 1.6 meters paracord
 
+Note: Paracord can be substituted with any 550 pound, 7 strand paracord which comes in many colours and patterns.
+
 # 1.
 
 ![Singe the ends of the paracord](https://i.imgur.com/VnEdsZK.jpg)
