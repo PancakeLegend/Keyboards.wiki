@@ -7,3 +7,5 @@ There are a number of sources for keycaps at various price points. Caps produced
 [KBDFans](https://kbdfans.cn/collections/keycaps) also stock a range of keycaps across a broad price and quality range.
 
 Keycaps can also be found on AliExpress and Ebay, but typically will not be high quality.
+
+[Massdrop](https://www.massdrop.com/mechanical-keyboards/drops) regularly have new and interesting keysets available. Expect to pay a premium and to have to wait for your order.
