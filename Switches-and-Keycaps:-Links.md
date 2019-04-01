@@ -1,5 +1,5 @@
 # Switches
-[KBDFans](https://kbdfans.cn/collections/switches) offer a wide variety of quality switches at competitive prices, with reasonable shipping rates and good customer service.
+[KBDFans](https://kbdfans.cn/collections/switches) offer a wide variety of quality MX compatible switches at competitive prices, with reasonable shipping rates and good customer service.
 
 # Keycaps
 There are a number of sources for MX compatible keycaps at various price points. Caps produced by [Signature Plastics](https://pimpmykeyboard.com/) and from GMK are very high quality products and demand a premium price.
