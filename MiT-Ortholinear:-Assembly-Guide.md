@@ -101,7 +101,7 @@ Before proceeding, do a visual inspection to check that all of your pins have go
 Note that plugging the USB cable into the Pro-Micro the first time can be difficult, so first make sure that it can be plugged and unplugged normally before proceeding.
 
 ![Dry fit](https://i.imgur.com/xQVaMy5.jpg)
-**5-1** Perform a dry-fit of the Pro-Micro. With the Pro-Micro inserted, the cable clip, USB cable, and the stainless steel sandwich plate in place, check that the Pro-Micro doesn't sit proud of the stainless steel plate. If it isn't flush with the plate, use a small screwdriver to gently adjust the shape of the USB support staple until it can fit together neatly.
+**5-1** Perform a dry-fit of the Pro-Micro. With the Pro-Micro inserted, the cable clip, USB cable, and the stainless steel sandwich plate in place, check that the Pro-Micro doesn't sit proud of the stainless steel plate. If it isn't flush with the plate, use a small screwdriver to gently adjust the shape of the USB support staple until it can fit together neatly. **DO NOT** press the Pro-Micro down to bend the staple as this can crush the metal housing of the USB jack.
 
 ![Solder with all the parts in place](https://i.imgur.com/aH2QVkJ.jpg)
 **5-2** With all the parts of the dry fit from the previous step in place, flip the board over on the table and solder the 4 corner pins of the Pro-Micro. Apply some pressure to the top of the PCB to keep everything in place. This step is necessary to make sure that the cable can be properly inserted and removed after the Pro-Micro is soldered in place.
