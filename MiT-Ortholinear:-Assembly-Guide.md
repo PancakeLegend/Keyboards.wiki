@@ -162,7 +162,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 ![Completed Keyboard](https://i.imgur.com/2E8flBE.jpg)
 
-Your keyboard is nearly complete. Time to find some great keycaps to go with it!
+Your keyboard is nearly complete. Time to [find some great keycaps](https://github.com/PancakeLegend/Keyboards/wiki/Switches-and-Keycaps:-Links) to go with it!
 
 
 
