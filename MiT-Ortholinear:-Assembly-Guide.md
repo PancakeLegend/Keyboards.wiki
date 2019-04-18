@@ -125,7 +125,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 # 7. Switches
 
 ![Remove PCB mount plastic pins](https://i.imgur.com/LHJ2OOh.jpg)
-**7-1** The PCB is designed for plate mount switches, however the only difference between plate mount and PCB mount switches are 2 small plastic locating pins on the bottom to the sides which are easily removed with flush cutters, nail clippers, or a sharp knife. Check which type you have and remove the small plastic pins if necessary. **DO NOT** remove the larger switch stem or metal pins.
+**7-1** The PCB is designed for plate mount switches, however the only difference between plate mount and PCB mount switches are 2 small plastic locating pins on the bottom to the sides - they are easily removed with flush cutters, nail clippers, or a sharp knife. Check which type you have and remove the small plastic pins if necessary. **DO NOT** remove the larger switch stem or metal pins.
 
 **Caution:** If the locating pins aren't removed very close to flush, the remaining dag may prevent the keyboard from fitting together neatly. Take your time and inspect each switch as you go.
 
