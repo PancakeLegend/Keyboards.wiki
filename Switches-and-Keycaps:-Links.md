@@ -11,4 +11,5 @@ Keycaps can also be found on AliExpress and Ebay, but typically will not be high
 [Massdrop](https://www.massdrop.com/mechanical-keyboards/drops) regularly have new and interesting keysets available. Expect to pay a premium and to have to wait for your order.
 
 ![Keycap Families](https://i.imgur.com/AUKMjO9.jpg)
+
 This image shows the shape of the most common keycap profiles that you are likely to encounter when searching for keycaps to buy.
