@@ -96,6 +96,8 @@ The purpose of the staple is to prevent the USB jack on the Pro-Micro from being
 
 # 5. Solder the Pro-Micro into the PCB
 
+Images in step 5 depict a PLMiT Ortholinear keybaord. The process for installing the Pro-Micro is identical between models.
+
 Before proceeding, do a visual inspection to check that all of your pins have good quality solder connections to the Pro-Micro.
 
 Note that plugging the USB cable into the Pro-Micro the first time can be difficult, so first make sure that it can be plugged and unplugged normally before proceeding.
