@@ -30,7 +30,7 @@ Assembly of the keypad requires that the Solderless USB braided cable is already
 * Paper insulator
 * Adhesive velvet foam base pad
 
-![Kit - Parts](https://i.imgur.com/wk68WqU.jpg)
+![Kit - Parts](https://i.imgur.com/SZvZm5j.jpg)
 
 * Arduino Pro-Micro
 * Header pins
