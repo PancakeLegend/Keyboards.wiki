@@ -63,7 +63,7 @@ Assembly of the keypad requires that the Solderless USB braided cable is already
 ![Bending diodes](https://i.imgur.com/XUVTRvt.jpg)
 **2-1** Cut the diode strip into pairs.  Place a pair on top of the diode bending tool, then fold over all 4 legs at the same time with the other hand. Repeat until all the diodes are bent.
 
-![Insert the diodes](https://i.imgur.com/tBKdWAO.jpg)
+![Insert the diodes](https://i.imgur.com/wQ5DaTw.jpg)
 **2-2** Insert one row of diodes. Take note of the orientation of the PCB, insert the diodes from the side which has the component numbers printed. The end of the diode with the black line should be inserted into the holes with the square solder pads as shown. After you insert the diode, bend the legs out slightly on the other side to keep them in place when you flip the board over to solder.
 
 ![Solder the diodes](https://i.imgur.com/ymjkBsr.jpg)
