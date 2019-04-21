@@ -113,7 +113,7 @@ Note that plugging the USB cable into the Pro-Micro the first time can be diffic
 
 **6-1** Connect your keypad to an internet connected computer and go to: http://keyboardchecker.com/
 
-![Short the switch pins](https://i.imgur.com/zpSk0z5.jpg)
+![Short the switch pins](https://i.imgur.com/j1i4KBp.jpg)
 ![Success](https://i.imgur.com/xhwh4b4.jpg)
 **6-2** Using a bent piece of wire, carefully short the pads of each key. If everything is working you should see the keys of the on-screen keyboard turning green as you short the switch pads. Do a little chair dance.
 
