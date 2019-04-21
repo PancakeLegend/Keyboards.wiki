@@ -56,7 +56,7 @@ Assembly of the keypad requires that the Solderless USB braided cable is already
 **1-4** Arrange the top plate and the stabilizers as shown.
 
 ![Insert the stabilizers](https://i.imgur.com/gKxaVa7.jpg)
-**1-5** Insert the stabilizers into the top plate with the bar underneath and the clip above the plate, then push down at the front to lock it in place.
+**1-5** Insert the stabilizers into the top plate with the bar underneath and the clip above the plate, then push down on the other side to lock it in place.
 
 # 2. Diodes
 
