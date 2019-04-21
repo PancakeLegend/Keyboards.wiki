@@ -2,7 +2,7 @@
 
 ## Please read the entire guide before beginning assembly
 
-![Completed Keyboard](https://i.imgur.com/UJrK6nh.jpg)
+![Completed Keypad](https://i.imgur.com/blbEZP2.jpg)
 
 **Estimated assembly time:** 3-4 hours
 
@@ -160,7 +160,7 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 # Congratulations!
 
-![Completed Keypad](https://i.imgur.com/2E8flBE.jpg)
+![Completed Keypad](https://i.imgur.com/zRR8SGE.jpg)
 
 Your keypad is nearly complete. Time to [find some great keycaps](https://github.com/PancakeLegend/Keyboards/wiki/Switches-and-Keycaps:-Links) to go with it!
 
