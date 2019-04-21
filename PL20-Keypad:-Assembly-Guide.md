@@ -148,12 +148,12 @@ If any key doesn't trigger, check that the diode is soldered in and oriented cor
 
 # 8. Attaching the foam base pad
 
-![Remove the holes](https://i.imgur.com/CK2PUeS.jpg)
+![Remove the holes](https://i.imgur.com/vM6wkcz.jpg)
 **8-1** Remove all the small circle cutouts for the switch stems from the foam pad with tweezers. Put the USB clip in place before proceeding.
 
 **8-2** Starting from the opposite end of the Pro-Micro, peel the backing enough to reveal the first column of switches.
 
-![Attach the foam pad](https://i.imgur.com/LGyyloB.jpg)
+![Attach the foam pad](https://i.imgur.com/cNthx5O.jpg)
 **8-3** Carefully align the holes for the first column of switch stems over the stems and lightly press down the pad.
 
 **8-4** Proceed to slowly peel the backing, align the holes to the stems then press the pad into position one column at a time until the pad if fully attached. You may need to lightly stretch or push the foam as you go to maintain alignment with the holes and the stems. 
