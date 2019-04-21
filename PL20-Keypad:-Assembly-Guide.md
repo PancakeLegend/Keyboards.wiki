@@ -22,7 +22,7 @@ Assembly of the keypad requires that the Solderless USB braided cable is already
 
 # What's in the kit:
 
-![Kit - Layers](https://i.imgur.com/OvMLE6D.jpg)
+![Kit - Layers](https://i.imgur.com/5NEeywE.jpg)
 
 * PCB
 * Top Plate
