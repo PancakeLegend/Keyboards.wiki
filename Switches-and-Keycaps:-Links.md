@@ -8,7 +8,7 @@ There are a number of sources for MX compatible keycaps at various price points.
 
 Keycaps can also be found on AliExpress and Ebay, but typically will not be high quality.
 
-[Massdrop](https://www.massdrop.com/mechanical-keyboards/drops) regularly have new and interesting keysets available. Expect to pay a premium and to have to wait for your order.
+[Drop](https://www.drop.com/mechanical-keyboards/drops), (Formerly Massdrop) regularly have new and interesting keysets available. Expect to pay a premium and to have to wait for your order.
 
 ![Keycap Families](https://i.imgur.com/AUKMjO9.jpg)
 
