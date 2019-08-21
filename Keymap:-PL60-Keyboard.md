@@ -5,4 +5,4 @@ Version 1-0
 
 The 'FN' (Function) keys access a different layer on the keyboard. They behave much like additional shift key. Hold the key down while pressing another key. Eg, FN + 8 = F8.
 
-CapsLock is accessed by pressing the FN key on the left while pressing the FN key on the right.
+CapsLock is accessed by holding the FN key on the right then pressing the FN key on the left.
