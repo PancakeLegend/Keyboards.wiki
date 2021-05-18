@@ -51,7 +51,7 @@ Cut the paracord to length so that the ends are about 10mm from the ends of the 
 # 4.
 
 ![Strip the ends of the cable](https://i.imgur.com/9tjSnUq.jpg)
-Strip about 7mm from the ends of the cable.
+Strip about 7mm-10 from the ends of the cable.
 
 # 5.
 
