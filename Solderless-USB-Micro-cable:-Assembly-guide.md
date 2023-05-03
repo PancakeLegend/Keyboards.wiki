@@ -106,7 +106,7 @@ Prepare the other end of the cable using the same method as described in steps 4
 # 15.
 
 ![Open out the holes slightly](https://i.imgur.com/koEtMJ0.jpg)
-You will need to open out the holes slightly by gently inserting a knife tip into the opening.
+You will need to open out the holes slightly by gently inserting a knife tip into the opening. Using a thick sewing needle to open the holes individually reportedly works best.
 
 # 16.
 
