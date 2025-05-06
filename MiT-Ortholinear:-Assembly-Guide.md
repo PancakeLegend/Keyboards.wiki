@@ -28,7 +28,7 @@ Assembly of the keyboard requires that the Solderless USB braided cable is alrea
 * Top Plate
 * Stainless Steel sandwich layer
 * Paper insulator
-* Adhesive velvet foam base pad
+* Adhesive EVA foam base pad
 
 ![Kit - Parts](https://i.imgur.com/wk68WqU.jpg)
 
