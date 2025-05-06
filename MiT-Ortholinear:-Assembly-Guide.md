@@ -14,7 +14,7 @@ Assembly of the keyboard requires that the Solderless USB braided cable is alrea
 * Soldering iron and solder
 * Flush cutters
 * A hard surface
-* Electrical tape
+* Electrical tape (or Kapton tape)
 * Small screwdriver
 * Tweezers
 * Micro USB cable
@@ -92,7 +92,7 @@ The purpose of the staple is to prevent the USB jack on the Pro-Micro from being
 **Caution:** This step can be difficult, it requires significant force to be applied to a delicate component. Be careful and remain patient, slowly work the spacers off. After removal of the spacers, re-straighten any bent pins with long nose pliers if necessary.
 
 ![Place electrical tape on the underside of the Pro-Micro](https://i.imgur.com/rguTYhX.jpg)
-**4-4** Place electrical tape on the underside of the Pro-Micro.
+**4-4** Place electrical tape (or Kapton tape) on the underside of the Pro-Micro.
 
 # 5. Solder the Pro-Micro into the PCB
 
